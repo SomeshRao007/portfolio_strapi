@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_shared_skills",
+  "info": {
+    "displayName": "Skill",
+    "icon": "brush"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    }
+  },
+  "config": {}
+}
